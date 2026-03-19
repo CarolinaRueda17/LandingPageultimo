@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salsamentaría Williams - LAS MEJORES OFERTAS</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+/* --- BARRA DE URGENCIA ROJA --- */
+.urgency-banner {
+    background: #ff0000;
+    color: white;
+    text-align: center;
+    padding: 12px 10px;
+    font-weight: 900;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: sticky;
+    top: 0;
+    z-index: 200;
+    animation: alert-flash 1.5s infinite;
+}
+@keyframes alert-flash { 0% { background: #ff0000; } 50% { background: #b30000; } 100% { background: #ff0000; } }
+
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#0b1f3a;color:#fff; scroll-behavior: smooth;}
+
+/* --- HEADER --- */
+header{display:flex;justify-content:space-between;align-items:center;padding:20px;background:#08172b;position:sticky;top:45px;z-index:100}
+.logo{font-size:24px;font-weight:bold;color:gold}
+
+.hero{padding:60px 20px;text-align:center;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1555992336-03a23c1bca99');background-size:cover}
+.timer{font-size:32px;color:gold;font-weight:bold;text-shadow: 0 0 10px rgba(255,215,0,0.5);}
+
+/* --- GALERÍA --- */
+.impact-gallery {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 20px;
+    scrollbar-width: none;
+}
+.impact-gallery img {
+    height: 400px;
+    border-radius: 15px;
+    border: 2px solid gold;
+    flex-shrink: 0;
+}
+
+/* --- VITRINA DE VENTAS --- */
+.sales-vault {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.product-card {
+    background: linear-gradient(145deg, #112b4a, #08172b);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #1a3a61;
+    position: relative;
+    transition: 0.3s;
+}
+.product-card:hover { transform: translateY(-10px); border-color: gold; box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); }
+.product-card img { width: 100%; height: 220px; object-fit: cover; border-radius: 15px; margin-bottom: 15px; }
+
+.badge-hot { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: #e53935; color: white; padding: 5px 15px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+
+.price-old { text-decoration: line-through; color: #888; font-size: 18px; display: block; }
+.price-promo { color: gold; font-size: 36px; font-weight: 900; display: block; margin-top: -5px; }
+
+.btn-buy-now {
+    background: gold; color: #000; padding: 15px; border: none; border-radius: 12px; width: 100%;
+    font-size: 18px; font-weight: 800; cursor: pointer; text-transform: uppercase;
+    animation: pulse 2s infinite;
+}
+@keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.03); } 100% { transform: scale(1); } }
+
+/* --- TESTIMONIOS --- */
+.testimonials-section { padding: 60px 20px; background: #08172b; }
+.test-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 25px; 
+    max-width: 1300px; 
+    margin: 0 auto; 
+}
+.test-box { 
+    background: #112b4a; 
+    padding: 30px; 
+    border-radius: 20px; 
+    border-top: 4px solid gold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.stars { color: gold; font-size: 16px; margin-bottom: 10px; }
+.client-type { display: block; font-size: 11px; color: #4fc3f7; font-weight: bold; margin-bottom: 8px; letter-spacing: 1px; }
+.test-box p { font-style: italic; line-height: 1.6; color: #e0e0e0; }
+.test-box strong { display: block; margin-top: 15px; color: gold; font-size: 14px; }
+
+/* --- FOOTER Y REDES --- */
+footer { background: #08172b; padding: 40px 20px; text-align: center; border-top: 2px solid gold; }
+.social-buttons { display: flex; justify-content: center; gap: 25px; margin-bottom: 20px; }
+.social-icon { font-size: 35px; color: white; transition: 0.3s; }
+.social-icon:hover { transform: translateY(-5px); }
+.fa-facebook:hover { color: #1877f2; }
+.fa-instagram:hover { color: #e4405f; }
+
+.whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; padding: 18px; border-radius: 50%; font-size: 28px; z-index: 200; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+</style>
+</head>
+<body>
+
+<div class="urgency-banner">
+    🚨 ¡ÚLTIMAS HORAS DE PRECIO DE FÁBRICA! EL STOCK SE ESTÁ AGOTANDO. 🚨
+</div>
+
+<header>
+    <div class="logo">Salsamentaría Williams</div>
+    <div style="color: gold; font-weight: bold;">🛒 PEDIDOS ABIERTOS</div>
+</header>
+
+<section class="hero">
+    <h1>🔥 "¡SABOR PREMIUM QUE ENAMORA A TU FAMILIA!" 🔥</h1>
+    <p>Calidad Premium para Negocios (Mayoristas) y Hogares (Detal)</p>
+    <div class="timer" id="timer">00:00:00</div>
+</section>
+
+<!-- GALERÍA ARRIBA -->
+<section class="impact-gallery">
+    <img src="Imagenes/ChorizotipoCoctel.png">
+    <img src="Imagenes/PernildeCerdo.png">
+    <img src="Imagenes/Mortadela.png">
+    <img src="Imagenes/QuedoDeCabeza.png">
+    <img src="Imagenes/SalchichaTipoMangera.png">
+</section>
+
+<!-- SECCIÓN DE VIDEO DE IMPACTO -->
+<section style="max-width: 1000px; margin: 40px auto; padding: 0 20px;">
+    <h2 style="text-align:center; color:gold; margin-bottom:20px;">🎬 NUESTRA CALIDAD EN ACCIÓN</h2>
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; border: 3px solid gold;">
+        <iframe width="100%" height="600px" src="https://www.youtube.com/embed/LMgIUPISc7Y?si=uURIZu3AoyZ67ZVT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</section>
+
+<h2 style="text-align:center; color:gold; font-size:36px; margin-top:50px;">OFERTAS IRRESISTIBLES</h2>
+<section class="sales-vault">
+
+    <!-- MORTADELA -->
+    <div class="product-card">
+        <div class="badge-hot">EL MÁS PEDIDO</div>
+        <img src="Imagenes/Mortadela1.jpeg">
+        <h3>Mortadela Especial</h3>
+        <span class="price-old">$12.500</span>
+        <span class="price-promo">$8.900</span>
+        <button class="btn-buy-now" onclick="goWA('Mortadela')">¡LO QUIERO YA!</button>
+    </div>
+
+    <!-- CHORIZO -->
+    <div class="product-card">
+        <div class="badge-hot">CALIDAD FÁBRICA</div>
+        <img src="Imagenes/ChorizoSantarrosano1.png">
+        <h3>Chorizo Tipo Coctel</h3>
+        <span class="price-old">$16.000</span>
+        <span class="price-promo">$12.500</span>
+        <button class="btn-buy-now" onclick="goWA('Chorizo Coctel')">PEDIR AHORA</button>
+    </div>
+
+    <!-- TOCINETA -->
+    <div class="product-card">
+        <div class="badge-hot">PREMIUM</div>
+        <img src="Imagenes/Tocineta1.png">
+        <h3>Tocineta Ahumada</h3>
+        <span class="price-old">$28.000</span>
+        <span class="price-promo">$21.900</span>
+        <button class="btn-buy-now" onclick="goWA('Tocineta')">¡COMPRAR HOY!</button>
+    </div>
+
+    <!-- HAMBURGUESA -->
+    <div class="product-card">
+        <div class="badge-hot">OFERTA REVENTADA</div>
+        <img src="Imagenes/CarnedeHamburguesa1.png">
+        <h3>Carne de Hamburguesa (X10)</h3>
+        <span class="price-old">$22.000</span>
+        <span class="price-promo">$17.500</span>
+        <button class="btn-buy-now" onclick="goWA('Carne de Hamburguesa')">PEDIR YA</button>
+    </div>
+
+    <!-- QUESO CABEZA -->
+    <div class="product-card">
+        <div class="badge-hot">TRADICIONAL</div>
+        <img src="Imagenes/quesodecabeza1.png">
+        <h3>Queso de Cabeza</h3>
+        <span class="price-old">$14.000</span>
+        <span class="price-promo">$10.800</span>
+        <button class="btn-buy-now" onclick="goWA('Queso de Cabeza')">LO QUIERO</button>
+    </div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonials-section">
+    <h2 style="text-align:center; color:gold; margin-bottom:50px; font-size: 32px;">LO QUE DICEN NUESTROS COMPRADORES ⭐⭐⭐⭐⭐</h2>
+    <div class="test-grid">
+        <div class="test-box">
+            <span class="client-type">📦 MAYORISTA (Tienda)</span>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Llevo 6 meses surtiendo mi negocio con Williams. El margen de ganancia es excelente y lo que más me gusta es la frescura."</p>
+            <strong>- Supermercado La 24</strong>
+        </div>
+        <div class="test-box">
+            <span class="client-type">🏠 COMPRA HOGAR</span>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"La tocineta es increíble. Pedí por la web y me llegó súper fresco. ¡Repetiré seguro!"</p>
+            <strong>- Familia Méndez</strong>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h3 style="color: gold; margin-bottom: 20px;">SÍGUENOS EN NUESTRAS REDES</h3>
+    <div class="social-buttons">
+        <a href="https://www.facebook.com/salsamentariawilliams?locale=es_LA" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/salsamentaria_williams_eu/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>© 2026 Salsamentaría Williams - ¡Calidad que se nota!</p>
+</footer>
+
+<div class="whatsapp-float" onclick="goWA('Información General')"><i class="fab fa-whatsapp"></i></div>
+
+<script>
+function goWA(p){
+    let msg = `🚨 ¡URGENTE! Vengo de la web y quiero asegurar mi oferta de: ${p}. ¿Me confirman disponibilidad?`;
+    window.open("https://wa.me/573102683141?text="+encodeURIComponent(msg));
+}
+
+let time=28800;
+setInterval(()=>{
+    time--;
+    let h=Math.floor(time/3600);
+    let m=Math.floor((time%3600)/60);
+    let s=time%60;
+    document.getElementById("timer").innerText=`⏳ ¡TIEMPO LÍMITE: ${h}:${m}:${s}!`;
+},1000);
+</script>
+
+</body>
+</html>
